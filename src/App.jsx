@@ -23,7 +23,6 @@ function App() {
           <Route path="signup" element={<Signup />} />
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
-
           <Route path="team" element={<Team />} />
           <Route path="error-404" element={<Error_404 />} />
           <Route path="*" element={<Error_404 />} />
